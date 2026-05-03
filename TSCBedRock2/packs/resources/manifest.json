@@ -1,0 +1,25 @@
+{
+  "format_version": 1,
+  "header": {
+    "name": "TSCBedRock2 Resources",
+    "description": "This is a client/server",
+    "uuid": "48588cd8-b79d-4b09-8e83-495eebcb8bf8",
+    "version": [
+      1,
+      0,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "description": "Resources for TSCBedRock2",
+      "type": "resources",
+      "uuid": "997deeba-6835-4d74-8156-f4047bc6ff92",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

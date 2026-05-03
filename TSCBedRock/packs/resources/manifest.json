@@ -1,0 +1,25 @@
+{
+  "format_version": 1,
+  "header": {
+    "name": "TSCBedRock Resources",
+    "description": "This is a roadmap for client/server",
+    "uuid": "a005082e-6e2b-4d62-abdc-5f58d03fc4e5",
+    "version": [
+      1,
+      0,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "description": "Resources for TSCBedRock",
+      "type": "resources",
+      "uuid": "2cd9b68b-200a-4968-888c-ef86e7359a49",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

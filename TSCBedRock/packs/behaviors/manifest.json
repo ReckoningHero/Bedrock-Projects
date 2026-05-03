@@ -1,0 +1,35 @@
+{
+  "format_version": 1,
+  "header": {
+    "name": "TSCBedRock Behaviors",
+    "description": "This is a roadmap for client/server",
+    "uuid": "099e8f25-f94f-44a7-ad64-9da65625cd8a",
+    "version": [
+      1,
+      0,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "description": "behaviours for TSCBedRock",
+      "type": "client_data",
+      "uuid": "b61d0860-f6b3-41b6-9f77-5df20e8e062e",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "a005082e-6e2b-4d62-abdc-5f58d03fc4e5",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
